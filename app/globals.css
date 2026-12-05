@@ -122,13 +122,6 @@ a {
   letter-spacing: 0.01em;
   line-height: 1;
 }
-.brand-name small {
-  color: var(--gold);
-  font-family: var(--sans);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.13em;
-}
 .brand-large {
   flex-direction: column;
   align-items: flex-start;
@@ -140,9 +133,6 @@ a {
 }
 .brand-large .brand-name {
   font-size: 33.92px;
-}
-.brand-large .brand-name small {
-  font-size: 12px;
 }
 .brand-crest-only .brand-crest {
   width: 86px;
@@ -279,15 +269,10 @@ a {
   position: relative;
   margin: 16px 0 0;
   font-family: var(--serif);
-  font-size: 38.16px;
+  font-size: clamp(26px, 8vw, 38.16px);
+  text-align: center;
   font-weight: 600;
   line-height: 1;
-}
-.loading-wordmark span {
-  color: var(--gold);
-  font-family: var(--sans);
-  font-size: 12px;
-  letter-spacing: 0.16em;
 }
 .loading-caption {
   margin: 17px 0 0;
@@ -1304,9 +1289,6 @@ a {
 .footer-top .crest-shield {
   fill: var(--wine);
 }
-.footer-top .brand-name small {
-  color: var(--wine);
-}
 .footer-wordmark {
   width: 100%;
   margin: 72px 0 0;
@@ -1894,9 +1876,6 @@ a {
   }
   .footer-top > .brand-large .brand-name {
     font-size: 23.32px;
-  }
-  .footer-top > .brand-large .brand-name small {
-    font-size: 9px;
   }
   .footer-wordmark {
     margin-top: 60px;

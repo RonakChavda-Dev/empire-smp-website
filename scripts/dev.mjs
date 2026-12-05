@@ -45,7 +45,7 @@ proxy.once("error", (error) => {
 });
 
 proxy.listen(8788, "127.0.0.1", () => {
-  console.log("Empire SMP local player-status proxy ready at http://127.0.0.1:8788");
+  console.log("The Empire Network local player-status proxy ready at http://127.0.0.1:8788");
   const nextCli = fileURLToPath(new URL("../node_modules/next/dist/bin/next", import.meta.url));
   const next = spawn(process.execPath, [nextCli, "dev", ...process.argv.slice(2)], { stdio: "inherit" });
 

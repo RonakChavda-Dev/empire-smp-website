@@ -38,7 +38,7 @@ export default function LoadingScreen() {
   if (!visible) return null;
 
   return (
-    <div className={`loading-screen${leaving ? " is-leaving" : ""}`} role="status" aria-label="Opening Empire SMP">
+    <div className={`loading-screen${leaving ? " is-leaving" : ""}`} role="status" aria-label="Opening The Empire Network">
       <div className="loading-seal" aria-hidden="true">
         <span className="loading-ring" />
         <svg viewBox="0 0 92 108" fill="none">
@@ -50,7 +50,7 @@ export default function LoadingScreen() {
           <path d="M30 72h32M33 77h26" className="loading-lines" />
         </svg>
       </div>
-      <p className="loading-wordmark">Empire <span>SMP</span></p>
+      <p className="loading-wordmark">The Empire Network</p>
       <p className="loading-caption">Opening the gates</p>
       <div className="loading-progress" aria-hidden="true"><span /></div>
     </div>

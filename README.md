@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏰 The Empire SMP
+# 🏰 The Empire Network
 
 **Build your own kingdom.**
 
@@ -15,7 +15,7 @@ Find your ground, make your mark, and decide what is worth defending.
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?logo=cloudflare&logoColor=white)
 
-![The Empire SMP](public/og-image.png)
+![The Empire Network](public/og-image.png)
 
 </div>
 
@@ -39,10 +39,10 @@ Find your ground, make your mark, and decide what is worth defending.
 
 | | |
 |---|---|
-| **Server address** | `theempiresmp.play.hosting` |
+| **Server address** | `empirenetwork.play.hosting` |
 | **Edition** | Minecraft Java Edition 1.8 – 26.3 |
 | **No account or launcher?** | Play in your browser with Eaglercraft at [eymenwsmc.site](https://eymenwsmc.site/) |
-| **Community** | [Empire SMP Discord](https://discord.gg/r8Tp55WBbS) |
+| **Community** | [The Empire Network Discord](https://discord.gg/r8Tp55WBbS) |
 
 Add the address to your Minecraft server list and you're in. If you don't own Minecraft or don't have a launcher, the browser version works on Eaglercraft 26.2 and 26.3 without any download.
 
@@ -259,6 +259,6 @@ For anything about the Minecraft server itself (rules, reports, appeals), head t
 
 <em>Make history, block by block.</em>
 
-<sub>The Empire SMP is a community server and is not affiliated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios.</sub>
+<sub>The Empire Network is a community server and is not affiliated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios.</sub>
 
 </div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const SERVER_IP = "theempiresmp.play.hosting";
+const SERVER_IP = "empirenetwork.play.hosting";
 const DISCORD_INVITE = "https://discord.gg/r8Tp55WBbS";
 
 export default function JoinActions({ compact = false }: { compact?: boolean }) {
@@ -21,7 +21,7 @@ export default function JoinActions({ compact = false }: { compact?: boolean }) 
   }
 
   return (
-    <div className={`join-actions${compact ? " join-actions-compact" : ""}`} aria-label="Join Empire SMP">
+    <div className={`join-actions${compact ? " join-actions-compact" : ""}`} aria-label="Join The Empire Network">
       <button className="join-action join-action-server" type="button" onClick={copyServerAddress}>
         <span className="join-action-label">{copied ? "Server IP copied" : copyFailed ? "Select the address below" : "Copy server IP"}</span>
         <strong>{SERVER_IP}</strong>
@@ -29,7 +29,7 @@ export default function JoinActions({ compact = false }: { compact?: boolean }) 
       </button>
       <a className="join-action join-action-discord" href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer">
         <span className="join-action-label">Join the community</span>
-        <strong>Empire SMP Discord</strong>
+        <strong>The Empire Network Discord</strong>
         <span className="join-action-hint">Open the Discord invite ↗</span>
       </a>
       {copyFailed && <p className="copy-fallback">Server address: <code>{SERVER_IP}</code></p>}

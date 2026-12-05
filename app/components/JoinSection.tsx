@@ -17,7 +17,7 @@ export default function JoinSection() {
         <Reveal className="realm-charter">
           <div className="charter-heading">
             <h3>A realm<br />without guarantees.</h3>
-            <p>Empire SMP is a shared survival world. Make something of your own, knowing the world can change around you.</p>
+            <p>The Empire Network is a shared survival world. Make something of your own, knowing the world can change around you.</p>
           </div>
           <div className="charter-clauses">
             {realmNotes.map((note) => <article className="charter-clause" key={note.title}>

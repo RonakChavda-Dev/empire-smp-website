@@ -14,7 +14,7 @@ export default function HomePage() {
     <main>
       <SiteHeader />
       <section className="hero" id="home" aria-labelledby="home-title">
-        <div className="hero-image" role="img" aria-label="The Empire SMP castle keep beneath a sunset sky" />
+        <div className="hero-image" role="img" aria-label="The Empire Network castle keep beneath a sunset sky" />
         <div className="hero-shade" />
         <div className="hero-frame">
           <div className="hero-copy">
@@ -24,7 +24,7 @@ export default function HomePage() {
             <p className="hero-description">The Empire is a Minecraft survival world. Find your ground, make your mark, and decide what is worth defending.</p>
             <a className="gold-button" href="#before-you-join">Enter the realm <span aria-hidden="true">↗</span></a>
           </div>
-          <aside className="realm-panel" aria-label="Empire SMP server information">
+          <aside className="realm-panel" aria-label="The Empire Network server information">
             <div className="realm-panel-heading">
               <div><p className="eyebrow">The realm at a glance</p><h2>Enter The Empire.</h2></div>
               <span className="realm-panel-crest" aria-hidden="true">♜</span>
@@ -66,7 +66,7 @@ export default function HomePage() {
           <EmpireMark large />
         </div>
         {/* <div className="footer-wordmark" aria-hidden="true">THE EMPIRE</div> */}
-        <div className="footer-bottom section-frame"><span>The Empire SMP · A shared survival world</span><a href="#home">Return to the keep ↑</a></div>
+        <div className="footer-bottom section-frame"><span>The Empire Network · A shared survival world</span><a href="#home">Return to the keep ↑</a></div>
       </footer>
     </main>
   );
